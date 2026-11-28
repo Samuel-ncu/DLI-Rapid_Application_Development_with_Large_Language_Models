@@ -6,7 +6,9 @@ model_path = "http://0.0.0.0:9004/v1"
 %env NVIDIA_BASE_URL=$model_path
 %env NVIDIA_DEFAULT_MODE=open
 
-model_name = "meta/llama-3.2-11b-vision-instruct"
+# model_name = "meta/llama-3.2-11b-vision-instruct" -2026/11/28 修改
+
+model_name = "nvidia/Llama-3.1-Nemotron-Nano-VL-8B-V1"
 
 ## Maybe you'll need more connectors? Maybe you'll need a different endpoint (this one may be down)? 
 llm = ChatNVIDIA(
