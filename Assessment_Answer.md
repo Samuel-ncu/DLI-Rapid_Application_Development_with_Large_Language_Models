@@ -185,4 +185,16 @@ results += [generate_images_from_image("img-files/tree-frog.jpg")]
 results += [generate_images_from_image("img-files/paint-cat.jpg")]
 ```
 
+# [模型選擇]
+```python
+import requests
+
+response = requests.get("http://llm_client:9000/v1/models")
+print(response.status_code)
+print(response.json())
+
+```
+### nvidia/nemotron-3.5-lightning-30b-a3b
+### nvidia/nemotron-3-nano-omni-30b-a3b-reasoning
+### google/gemma-3-4b-it
 
